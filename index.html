@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service — Discord FYSC</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        discord: {
+                            bg: '#1e1f22',
+                            card: '#2b2d31',
+                            hover: '#35373c',
+                            blurple: '#5865f2',
+                            blurpleHover: '#4752c4',
+                            text: '#dbdee1',
+                            muted: '#949ba4'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-discord-bg text-discord-text font-sans antialiased selection:bg-discord-blurple selection:text-white min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-discord-bg/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-discord-blurple flex items-center justify-center shadow-lg shadow-discord-blurple/20 text-white font-extrabold text-base tracking-tight">
+                    FYSC
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-white font-bold text-lg leading-tight">Discord FYSC</h1>
+                        <span class="text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-white/10 text-discord-text">Official</span>
+                    </div>
+                    <p class="text-xs text-discord-muted">Legal &amp; Compliance Documentation</p>
+                </div>
+            </div>
+
+            <div class="hidden sm:flex flex-col items-end text-xs text-discord-muted font-mono">
+                <span>DOC-ID: FYSC-TOS-2026</span>
+                <span>Last Updated: Dec 13, 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+
+        <!-- Intro / Legal Header Card -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-10 border border-white/10 shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-6 mb-6 border-b border-white/10">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-discord-blurple/15 text-discord-blurple text-xs font-semibold uppercase tracking-wide">
+                    <span>Terms of Service</span>
+                    <span>•</span>
+                    <span>Effective Immediately</span>
+                </div>
+                <span class="text-xs font-mono text-discord-muted sm:hidden">Updated: Dec 13, 2026</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+                Discord FYSC &amp; Official Server Terms of Service
+            </h2>
+            <p class="text-discord-text/90 leading-relaxed text-sm sm:text-base">
+                Please read these Terms of Service (<strong class="text-white">"Terms"</strong>) carefully before using the <strong class="text-white">Discord FYSC</strong> application or participating in the <strong class="text-white">Official Discord FYSC Server</strong>. By accessing, inviting, or interacting with our services, you acknowledge that you have read, understood, and agreed to be legally bound by the rules and enforcement policies set forth below.
+            </p>
+        </section>
+
+        <!-- Section 1: General Conduct -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-4">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">1</span>
+                General Conduct &amp; Eligibility
+            </h3>
+            <ul class="space-y-3 text-sm sm:text-base text-discord-text/90 list-disc pl-5 marker:text-discord-blurple">
+                <li>
+                    You must strictly comply with <a href="https://discord.com/terms" target="_blank" rel="noopener noreferrer" class="text-discord-blurple hover:underline font-medium">Discord’s Terms of Service</a> and <a href="https://discord.com/guidelines" target="_blank" rel="noopener noreferrer" class="text-discord-blurple hover:underline font-medium">Community Guidelines</a> at all times.
+                </li>
+                <li>
+                    Evading active punishments using alternate accounts (<strong class="text-white">alt-accounting</strong>) is strictly prohibited and will result in immediate escalation of penalties up to a permanent ban.
+                </li>
+                <li>
+                    Staff and developers reserve the right to interpret these rules and issue appropriate moderation actions at their discretion to preserve a fair and safe environment.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section 2: Bot & Server Rules -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-6">
+            <div>
+                <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">2</span>
+                    Bot &amp; Server Rules
+                </h3>
+                <p class="text-sm text-discord-muted mt-1">All rules apply across the official Discord FYSC server and bot commands.</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+                <!-- Rule 1 -->
+                <div class="bg-discord-bg/70 rounded-xl p-5 border border-white/5 hover:border-white/10 transition-colors">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h4 class="font-bold text-white text-base">Rule 1: Command Grinding Restrictions</h4>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-white/5 text-discord-muted">Bot Usage</span>
+                    </div>
+                    <p class="text-sm text-discord-text/90 mb-3">
+                        Using grinding commands (e.g., <code class="px-1.5 py-0.5 rounded bg-black/40 text-amber-300 font-mono text-xs">!video</code>, <code class="px-1.5 py-0.5 rounded bg-black/40 text-amber-300 font-mono text-xs">!short</code>) in normal channels is strictly prohibited. Grinding commands are only permitted in designated grinding channels.
+                    </p>
+                    <div class="text-xs bg-black/25 rounded-lg p-3 border border-white/5 flex flex-wrap items-center gap-1.5">
+                        <span class="font-semibold text-white mr-1">Escalation:</span>
+                        <span>3🟢 → 🟡</span>
+                        <span class="text-discord-muted">|</span>
+                        <span>2🟡 → 🟠</span>
+                        <span class="text-discord-muted">|</span>
+                        <span>Max: 🔴 → 🟣</span>
+                    </div>
+                </div>
+
+                <!-- Rule 2 -->
+                <div class="bg-discord-bg/70 rounded-xl p-5 border border-white/5 hover:border-white/10 transition-colors">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h4 class="font-bold text-white text-base">Rule 2: Owner Pinging &amp; Ghost-Pinging</h4>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">Evidence Required</span>
+                    </div>
+                    <p class="text-sm text-discord-text/90 mb-3">
+                        Pinging or ghost-pinging the bot/server owner is prohibited unless there is a verified emergency (such as the bot or server going offline). Reports require valid proof (screenshots or message links).
+                    </p>
+                    <div class="text-xs bg-black/25 rounded-lg p-3 border border-white/5 flex flex-wrap items-center gap-1.5">
+                        <span class="font-semibold text-white mr-1">Escalation:</span>
+                        <span>2🟡 → 🟠</span>
+                        <span class="text-discord-muted">|</span>
+                        <span>2🟠 → 🔴</span>
+                        <span class="text-discord-muted">|</span>
+                        <span>Max: 🟣 → ⚫</span>
+                    </div>
+                </div>
+
+                <!-- Rule 3 -->
+                <div class="bg-discord-bg/70 rounded-xl p-5 border border-white/5 hover:border-white/10 transition-colors">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h4 class="font-bold text-white text-base">Rule 3: Anti-Spam Policy</h4>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-white/5 text-discord-muted">Chat Conduct</span>
+                    </div>
+                    <p class="text-sm text-discord-text/90 mb-3">
+                        Spamming (including message flooding, repeated text, or excessive command spam) is not allowed in normal channels.
+                    </p>
+                    <div class="text-xs bg-black/25 rounded-lg p-3 border border-white/5 flex flex-wrap items-center gap-1.5">
+                        <span class="font-semibold text-white mr-1">Escalation:</span>
+                        <span>2🟡 → 🟠</span>
+                        <span class="text-discord-muted">|</span>
+                        <span>2🟠 → 🔴</span>
+                        <span class="text-discord-muted">|</span>
+                        <span>Max: 🔴</span>
+                    </div>
+                </div>
+
+                <!-- Rule 4 -->
+                <div class="bg-discord-bg/70 rounded-xl p-5 border border-white/5 hover:border-white/10 transition-colors">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h4 class="font-bold text-white text-base">Rule 4: Zero Tolerance for NSFW, Harassment &amp; Hate Speech</h4>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-rose-500/10 text-rose-300 border border-rose-500/20">Severe Offense</span>
+                    </div>
+                    <p class="text-sm text-discord-text/90 mb-3">
+                        Posting inappropriate content (NSFW, gore, or graphic material), harassment, and hate speech are strictly prohibited throughout the server.
+                    </p>
+                    <div class="text-xs bg-black/25 rounded-lg p-3 border border-white/5 space-y-1.5">
+                        <div><span class="font-semibold text-white">Severity-Based Action:</span> Low (🟡) to High (🟠 – ⚫)</div>
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <span class="font-semibold text-white mr-1">Progression:</span>
+                            <span>2🟡 → 🟠</span>
+                            <span class="text-discord-muted">|</span>
+                            <span>2🟠 → 🟣</span>
+                            <span class="text-discord-muted">|</span>
+                            <span>2🟣 → ⚫</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rule 5 -->
+                <div class="bg-discord-bg/70 rounded-xl p-5 border border-white/5 hover:border-white/10 transition-colors">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h4 class="font-bold text-white text-base">Rule 5: FYSC Profile &amp; Channel Naming Policy</h4>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-white/5 text-discord-muted">Leaderboard Integrity</span>
+                    </div>
+                    <p class="text-sm text-discord-text/90 mb-3">
+                        Slurs and offensive language are prohibited in FYSC names, especially while ranked in the <strong class="text-white">Top 50</strong>.
+                    </p>
+                    <div class="text-xs bg-black/25 rounded-lg p-3 border border-white/5">
+                        <span class="font-semibold text-white">Enforcement:</span> Immediate channel removal in FYSC. If the offending name is not changed within <strong class="text-white">24 hours</strong>, staff will forcibly change your FYSC name.
+                    </div>
+                </div>
+
+                <!-- Rule 6 -->
+                <div class="bg-discord-bg/70 rounded-xl p-5 border border-rose-500/20 hover:border-rose-500/40 transition-colors">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h4 class="font-bold text-white text-base">Rule 6: System Integrity &amp; Database Security</h4>
+                        <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-rose-500/20 text-rose-300 font-semibold">Zero Tolerance</span>
+                    </div>
+                    <p class="text-sm text-discord-text/90 mb-3">
+                        Under no circumstances may any user attempt to gain unauthorized access to our database or directly alter bot variables in FYSC.
+                    </p>
+                    <div class="text-xs bg-black/25 rounded-lg p-3 border border-white/5">
+                        <span class="font-semibold text-white">Enforcement:</span> Immediate ⚫ <strong class="text-white">Permanent Ban</strong> from both the bot and server.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Punishment Tiers & Escalation -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-6">
+            <div>
+                <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">3</span>
+                    Punishment Tiers &amp; Escalation System
+                </h3>
+                <p class="text-sm text-discord-muted mt-1">Violations are tracked per rule and escalate according to the tier matrix below.</p>
+            </div>
+
+            <!-- Responsive Table -->
+            <div class="overflow-x-auto rounded-xl border border-white/10">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-discord-bg text-white border-b border-white/10">
+                            <th class="py-3.5 px-4 font-semibold">Tier</th>
+                            <th class="py-3.5 px-4 font-semibold">Punishment Level</th>
+                            <th class="py-3.5 px-4 font-semibold">Duration / Effect</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5 bg-discord-bg/40">
+                        <tr>
+                            <td class="py-3 px-4 text-base">🟢</td>
+                            <td class="py-3 px-4 font-medium text-white">Warning</td>
+                            <td class="py-3 px-4 text-discord-muted">Formal notice logged on your record</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 text-base">🟡</td>
+                            <td class="py-3 px-4 font-medium text-white">Short Timeout</td>
+                            <td class="py-3 px-4 text-discord-muted">10 minutes – 1 hour</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 text-base">🟠</td>
+                            <td class="py-3 px-4 font-medium text-white">Extended Timeout</td>
+                            <td class="py-3 px-4 text-discord-muted">Greater than 1 hour</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 text-base">🔴</td>
+                            <td class="py-3 px-4 font-medium text-white">Short Temporary Ban</td>
+                            <td class="py-3 px-4 text-discord-muted">12 hours – 3 days</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 text-base">🟣</td>
+                            <td class="py-3 px-4 font-medium text-white">Extended Temporary Ban</td>
+                            <td class="py-3 px-4 text-discord-muted">Greater than 3 days</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 text-base">⚫</td>
+                            <td class="py-3 px-4 font-medium text-white">Permanent Ban</td>
+                            <td class="py-3 px-4 text-discord-muted">Permanent removal from the server and/or bot</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Escalation Logic Explanation -->
+            <div class="bg-discord-bg/70 rounded-xl p-5 border border-white/5 space-y-3 text-sm text-discord-text/90">
+                <h4 class="font-bold text-white">How Escalation Works</h4>
+                <ul class="space-y-2 list-disc pl-5 marker:text-discord-blurple">
+                    <li>
+                        <strong class="text-white">Threshold Progression (<code class="font-mono text-xs bg-black/40 px-1.5 py-0.5 rounded">{num}{level} → {level}</code>):</strong> Accumulating the specified number of infractions at a lower level upgrades your next violation to the next tier (for example, <code class="font-mono text-xs bg-black/40 px-1.5 py-0.5 rounded">3🟢 → 🟡</code> means 3 Warnings result in a Short Timeout on your 4th offense).
+                    </li>
+                    <li>
+                        <strong class="text-white">Sequential Steps (<code class="font-mono text-xs bg-black/40 px-1.5 py-0.5 rounded">1.{level}, 2.{level}</code>):</strong> Indicates the exact punishment issued on your 1st, 2nd, or subsequent violation.
+                    </li>
+                    <li>
+                        <strong class="text-white">Maximum Caps (<code class="font-mono text-xs bg-black/40 px-1.5 py-0.5 rounded">max</code>):</strong> Once your violation history exceeds the progression sequence, further offenses trigger the maximum punishment listed (if multiple maximum tiers are listed, they apply in sequence).
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 4: Modifications & Appeals -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-3">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">4</span>
+                Amendments &amp; Moderation Appeals
+            </h3>
+            <p class="text-sm sm:text-base text-discord-text/90 leading-relaxed">
+                The Discord FYSC administration reserves the right to amend, modify, or replace these Terms of Service at any time without prior notice. Continued use of <strong class="text-white">Discord FYSC</strong> following any updates constitutes binding acceptance of the revised Terms. If you believe an enforcement action was issued in error, you may submit a formal appeal to the moderation team accompanied by valid supporting evidence.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 px-4 text-center text-xs text-discord-muted space-y-1.5">
+        <p class="font-medium text-discord-text/80">&copy; 2026 Discord FYSC Administration. All rights reserved.</p>
+        <p>Discord FYSC is an independent service and is not affiliated with, endorsed, or sponsored by Discord Inc.</p>
+    </footer>
+</body>
+</html>
