@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Discord FYSC</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        discord: {
+                            bg: '#1e1f22',
+                            card: '#2b2d31',
+                            hover: '#35373c',
+                            blurple: '#5865f2',
+                            blurpleHover: '#4752c4',
+                            text: '#dbdee1',
+                            muted: '#949ba4'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-discord-bg text-discord-text font-sans antialiased selection:bg-discord-blurple selection:text-white min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-discord-bg/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-discord-blurple flex items-center justify-center shadow-lg shadow-discord-blurple/20 text-white font-extrabold text-base tracking-tight">
+                    FYSC
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-white font-bold text-lg leading-tight">Discord FYSC</h1>
+                        <span class="text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-white/10 text-discord-text">Official</span>
+                    </div>
+                    <p class="text-xs text-discord-muted">Legal &amp; Compliance Documentation</p>
+                </div>
+            </div>
+
+            <div class="hidden sm:flex flex-col items-end text-xs text-discord-muted font-mono">
+                <span>DOC-ID: FYSC-PP-2026</span>
+                <span>Last Updated: Dec 13, 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+
+        <!-- Intro / Legal Header Card -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-10 border border-white/10 shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-6 mb-6 border-b border-white/10">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-discord-blurple/15 text-discord-blurple text-xs font-semibold uppercase tracking-wide">
+                    <span>Privacy Policy</span>
+                    <span>•</span>
+                    <span>Effective Immediately</span>
+                </div>
+                <span class="text-xs font-mono text-discord-muted sm:hidden">Updated: Dec 13, 2026</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+                Discord FYSC &amp; Official Server Privacy Policy
+            </h2>
+            <p class="text-discord-text/90 leading-relaxed text-sm sm:text-base">
+                This Privacy Policy describes how <strong class="text-white">Discord FYSC</strong> (<strong class="text-white">"we," "our,"</strong> or <strong class="text-white">"the Service"</strong>) collects, stores, uses, and protects information when you interact with the Discord FYSC bot or participate in the Official Discord FYSC Server. By using our Service, you consent to the data practices outlined in this policy.
+            </p>
+        </section>
+
+        <!-- Section 1: Information We Collect -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-4">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">1</span>
+                Information We Collect
+            </h3>
+            <p class="text-sm sm:text-base text-discord-text/90 leading-relaxed">
+                To operate game mechanics, leaderboards, and automated moderation, we collect only the minimum data necessary through the Discord API and user commands:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="bg-discord-bg/70 rounded-xl p-4 border border-white/5">
+                    <h4 class="font-bold text-white text-sm mb-1.5">Discord Account Identifiers</h4>
+                    <p class="text-xs sm:text-sm text-discord-text/85 leading-relaxed">
+                        Your unique Discord User ID, Server (Guild) ID, and Channel ID required to associate gameplay progress and permissions with your account.
+                    </p>
+                </div>
+                <div class="bg-discord-bg/70 rounded-xl p-4 border border-white/5">
+                    <h4 class="font-bold text-white text-sm mb-1.5">FYSC Profile &amp; Gameplay Data</h4>
+                    <p class="text-xs sm:text-sm text-discord-text/85 leading-relaxed">
+                        Custom FYSC channel names, command usage (e.g., <code class="font-mono text-xs text-amber-300">!video</code>, <code class="font-mono text-xs text-amber-300">!short</code>), currency/stats, and Top 50 leaderboard rankings.
+                    </p>
+                </div>
+                <div class="bg-discord-bg/70 rounded-xl p-4 border border-white/5">
+                    <h4 class="font-bold text-white text-sm mb-1.5">Moderation &amp; Compliance Records</h4>
+                    <p class="text-xs sm:text-sm text-discord-text/85 leading-relaxed">
+                        Logs of rule infractions, punishment tiers (🟢 through ⚫), timestamps, and submitted report evidence (such as screenshots or message IDs).
+                    </p>
+                </div>
+                <div class="bg-discord-bg/70 rounded-xl p-4 border border-white/5">
+                    <h4 class="font-bold text-white text-sm mb-1.5">Command Interactions</h4>
+                    <p class="text-xs sm:text-sm text-discord-text/85 leading-relaxed">
+                        Content explicitly passed into bot commands. We do <strong class="text-white">not</strong> read, store, or log private Direct Messages or unrelated server conversations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: How We Use Collected Data -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-4">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">2</span>
+                How We Use Your Information
+            </h3>
+            <ul class="space-y-3 text-sm sm:text-base text-discord-text/90 list-disc pl-5 marker:text-discord-blurple">
+                <li>
+                    <strong class="text-white">Core Functionality:</strong> To save your FYSC progress, execute grinding commands, and display public Top 50 leaderboards.
+                </li>
+                <li>
+                    <strong class="text-white">Rule Enforcement &amp; Escalation:</strong> To track infraction counts per rule, apply automated or manual timeouts/bans, and enforce FYSC naming policies.
+                </li>
+                <li>
+                    <strong class="text-white">Security &amp; Anti-Abuse:</strong> To detect database tampering, variable manipulation, alt-account evasion, and unauthorized exploits.
+                </li>
+                <li>
+                    <strong class="text-white">Service Stability:</strong> To diagnose outages, monitor bot performance, and prevent command spam in restricted channels.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section 3: Data Storage & Security -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-4">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">3</span>
+                Data Storage, Security &amp; Third-Party Sharing
+            </h3>
+            <div class="space-y-3 text-sm sm:text-base text-discord-text/90 leading-relaxed">
+                <p>
+                    All user and gameplay records are stored in access-controlled databases restricted exclusively to authorized <strong class="text-white">Discord FYSC</strong> developers. We implement strict technical safeguards to prevent unauthorized access or direct variable manipulation.
+                </p>
+                <p>
+                    <strong class="text-white">No Sale of Data:</strong> We never sell, rent, trade, or monetize your personal data or Discord identifiers to third parties, advertisers, or data brokers. Data is only processed through Discord’s infrastructure as required to deliver bot responses, or disclosed if legally compelled by applicable law.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 4: Data Retention & User Rights -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-4">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">4</span>
+                Data Retention &amp; Your Rights
+            </h3>
+            <ul class="space-y-3 text-sm sm:text-base text-discord-text/90 list-disc pl-5 marker:text-discord-blurple">
+                <li>
+                    <strong class="text-white">Active Gameplay Data:</strong> Retained for as long as you continue using Discord FYSC so your profile and stats remain intact.
+                </li>
+                <li>
+                    <strong class="text-white">Moderation &amp; Ban Records:</strong> Infractions and permanent ban identifiers (<strong class="text-white">⚫</strong>) are retained indefinitely to enforce server security and prevent ban evasion.
+                </li>
+                <li>
+                    <strong class="text-white">Data Access &amp; Deletion Requests:</strong> You may request a summary of your stored FYSC profile data or request deletion of your non-moderation gameplay data by contacting the Discord FYSC administration via the official server. Please note that deleting gameplay data will permanently reset your FYSC progress.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section 5: Policy Updates & Children's Privacy -->
+        <section class="bg-discord-card rounded-2xl p-6 sm:p-8 border border-white/5 shadow-xl space-y-3">
+            <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-white/10 text-white text-sm flex items-center justify-center font-bold">5</span>
+                Eligibility &amp; Policy Updates
+            </h3>
+            <p class="text-sm sm:text-base text-discord-text/90 leading-relaxed">
+                In accordance with <a href="https://discord.com/terms" target="_blank" rel="noopener noreferrer" class="text-discord-blurple hover:underline font-medium">Discord’s Terms of Service</a>, Discord FYSC is not intended for individuals under the minimum age required to use Discord in their jurisdiction. We reserve the right to update this Privacy Policy at any time; continued use of the bot or official server following changes constitutes acceptance of the updated policy.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 px-4 text-center text-xs text-discord-muted space-y-1.5">
+        <p class="font-medium text-discord-text/80">&copy; 2026 Discord FYSC Administration. All rights reserved.</p>
+        <p>Discord FYSC is an independent service and is not affiliated with, endorsed, or sponsored by Discord Inc.</p>
+    </footer>
+</body>
+</html>
